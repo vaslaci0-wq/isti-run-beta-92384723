@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MC Isti Run - TikTok Live Edition</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="tiktok-container">
+    <div class="left-sidebar">
+        <div class="profile-area">
+            <img src="player.jpg" class="profile-pic" alt="Isti">
+            <div class="profile-info">
+                <div class="username">MC Isti Official <span class="live-status">LIVE</span></div>
+                <div class="live-stats">
+                    <span id="viewer-count">👁️ 15.2K</span> • 
+                    <span id="like-count">❤️ 42.5K</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="shop-container">
+            <div class="shop-title">BOHÓC BOLT 🤡</div>
+            <div id="balance-display">Pénzed: 0$</div>
+            
+            <div class="shop-item">
+                <span>🕶️ Napszemüveg</span>
+                <button id="btn-glasses" onclick="buySkin('glasses', 5000)">5k</button>
+            </div>
+            <div class="shop-item">
+                <span>⛓️ Arany lánc</span>
+                <button id="btn-chain" onclick="buySkin('chain', 15000)">15k</button>
+            </div>
+            <div class="shop-item">
+                <span>🎩 Cilinder</span>
+                <button id="btn-hat" onclick="buySkin('hat', 30000)">30k</button>
+            </div>
+            <div class="shop-item">
+                <span>👑 Korona</span>
+                <button id="btn-crown" onclick="buySkin('crown', 50000)">50k</button>
+            </div>
+            <div class="shop-item">
+                <span>🔥 Aura (Láng)</span>
+                <button id="btn-aura" onclick="buySkin('aura', 100000)">100k</button>
+            </div>
+            <div class="shop-item">
+                <span>✨ Kompatibilis ragyogás</span>
+                <button id="btn-glow" onclick="buySkin('glow', 200000)">200k</button>
+            </div>
+        </div>
+        <div class="follow-button">KÖVETÉS</div>
+    </div>
+
+    <div class="game-area">
+        <canvas id="gameCanvas"></canvas>
+    </div>
+
+    <div class="right-sidebar">
+        <div class="live-stats-header">LIVE Chat</div>
+        <div class="chat-feed" id="chatFeed"></div>
+    </div>
+</div>
+
+<script src="game.js"></script>
+</body>
+</html>
